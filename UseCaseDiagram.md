@@ -2,7 +2,7 @@
 
 Ниже представлена диаграмма вариантов использования для системы «Абитуриент»:
 
-![Use Case Diagram](/images/UseCaseDiagram_Abiturient.png)
+![Use Case Diagram](./images/UseCaseDiagram_Abiturient.png)
 
 ## Текстовый сценарий к варианту использования «Войти в систему»
 
