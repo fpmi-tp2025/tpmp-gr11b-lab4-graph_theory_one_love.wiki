@@ -2,7 +2,7 @@
 
 Ниже представлена диаграмма вариантов использования для системы «Абитуриент»:
 
-![Use Case Diagram](./images/UseCaseDiagram_Abiturient.png)
+![](https://github.com/fpmi-tp2025/tpmp-gr11b-lab4-graph_theory_one_love/blob/731c86a500d542e8b036c0ee6f1650a07cecf892/images/UseCaseDiagram_Abiturient.png)
 
 ## Текстовый сценарий к варианту использования «Войти в систему»
 
