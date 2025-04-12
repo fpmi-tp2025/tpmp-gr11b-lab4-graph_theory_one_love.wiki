@@ -5,7 +5,7 @@
 
 **Основные разделы Wiki**:
 
-1. [Индивидуальный проект](./IndividualProject.md)  
+1. [Индивидуальные проекты](./IndividualProject.md)  
 2. [Глоссарий](./Glossary.md)  
 3. [Функциональные требования](./FunctionalRequirements.md)  
 4. [Спецификация проекта](./ProjectSpecification.md)  
