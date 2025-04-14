@@ -7,4 +7,4 @@
 3. **Схема базы данных**: визуальное представление отношений между таблицами.
 4. **Организация работы с репозиторием**: использование GitHub Projects для планирования задач, ветвления, code review и т.д.
 
-[Ссылка на презентацию](./presentation.pdf)  
+[Ссылка на презентацию](https://www.canva.com/design/DAGkpa0JP2o/SvEnBRlpZaN_p5vnxI7ymw/edit?utm_content=DAGkpa0JP2o&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)  
